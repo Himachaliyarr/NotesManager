@@ -1,0 +1,1 @@
+The notes viewer renders PDF pages with PDF.js at a device-aware resolution and overlays a light watermark containing the viewer's name and email. Uploaded PDFs are stored as provided, so clarity of scanned pages depends on the source file. The viewer is a deterrent, not screenshot protection.
