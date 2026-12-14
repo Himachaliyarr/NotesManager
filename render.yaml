@@ -19,7 +19,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        value: https://fbh4l89v-5001.inc1.devtunnels.ms
+        value: https://academy-notes-api.onrender.com
       - key: VITE_GOOGLE_CLIENT_ID
         value: 701559633672-nr2l03i3s0kjoo9sr6ql2h9oj5c387a3.apps.googleusercontent.com
     routes:

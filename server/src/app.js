@@ -113,7 +113,9 @@ app.use((err, req, res, next) => {
     ? errorStatus
     : 500;
   const message = status >= 500
-    ? 'Server error'
+    ? (process.env.NODE_ENV !== 'production' && err.expose
+      ? err.message
+      : 'Server error')
     : err.message || 'Request failed';
   res.status(status).json({ message });
 });
