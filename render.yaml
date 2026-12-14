@@ -8,8 +8,8 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
-      - key: CLIENT_URL
-        value: https://notesmanager-b7wr.onrender.com
+      - key: CLIENT_URLS
+        value: https://notesmanager-b7wr.onrender.com,https://academynotesmanager.onrender.com
 
   - type: web
     name: academy-notes-portal
